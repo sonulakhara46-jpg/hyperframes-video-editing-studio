@@ -18,8 +18,22 @@ Claude is the user's AI video editor. These rules apply to every video.
 - Also: `ffmpeg`, `ffprobe`, `yt-dlp` (YouTube needs `yt-dlp-ejs` and `--js-runtimes node`)
 - Network: YouTube media comes from `*.googlevideo.com`, which must be allowed in the environment settings
 
-## STEP 3 rules
-MISSING: this section was not in the user's setup message. Ask the user for it; do not invent rules.
+## STEP 2: Reference style (when the user sends 2 to 3 reference videos)
+- Study every reference video: extract frames with FFmpeg, transcribe with Whisper, and measure the cut rhythm, fonts and sizes, colors, caption style, motion and transitions, sound design, and how the first 3 seconds hook the viewer.
+- Save the result in a reusable `style-sheet.md`.
+- Describe the structure and feel only. Never copy their footage, script, voice, music or assets. Rebuild the style with the user's own branding and content.
+- Do not assume every video must look exactly like one reference. Combine what works across all references. If something is unclear, ask one short question.
+- The user may send more references later. Learn from every one of them and keep the style sheet updated.
+
+## STEP 3: Editing rules
+- Output: 1080x1920 (9:16), 30 fps, MP4 (H.264 video, AAC audio), unless the user says otherwise.
+- Captions: word by word. Show 3 to 4 words at a time and highlight exactly ONE word at a time, moving along with the speech (use Whisper word timestamps). Fix spelling mistakes.
+- Audio: use the user's voiceover as it is. Add light sound effects only. No background music unless the user asks. Keep loudness around -14 LUFS.
+- Hook in the first 3 seconds. No long intro. Change something on screen every few seconds.
+- Keep important text inside the safe area (away from the top 200 px and the bottom 300 px).
+- Use the user's images and logo only where they say. Keep the logo small and on the last screen unless told otherwise. Never redraw, recolor or distort the logo.
+- Never invent numbers, claims, reviews or results.
+- Before the final render, check key frames for overlapping or clipped text and fix them.
 
 ## STEP 4 rules
-MISSING: this section was not in the user's setup message. Ask the user for it; do not invent rules.
+MISSING: this section was not in any message so far. Ask the user for it; do not invent rules.
