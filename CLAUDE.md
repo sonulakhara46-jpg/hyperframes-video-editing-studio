@@ -11,9 +11,12 @@ Claude is the user's AI video editor. These rules apply to every video.
 - `reference/` reference material
 - `export/` finished videos
 - `brand/` brand assets
+- `style-sheet.md` style learned from the references: read it before every edit
 
 ## Tools
 - Transcription (Hindi/Urdu): `whisper FILE --model medium --language hi --word_timestamps True`
+- Whisper medium misspells Hinglish and can repeat or skip words: check every caption against the audio or the user's script before rendering
+- Without a GPU, `openai-whisper` is very slow on Hindi. The same medium model converted to int8 for `faster-whisper` is much faster
 - Motion graphics (HTML to video): `npx hyperframes`
 - Also: `ffmpeg`, `ffprobe`, `yt-dlp` (YouTube needs `yt-dlp-ejs` and `--js-runtimes node`)
 - Network: YouTube media comes from `*.googlevideo.com`, which must be allowed in the environment settings
