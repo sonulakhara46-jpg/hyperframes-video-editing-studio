@@ -1,6 +1,6 @@
 # Style sheet
 
-Built from 2 references (A and B). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
+Built from 3 references: A and B for the whole style, C for the font style (see "Font style C"). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
 All sizes are for 1080x1920, scaled up from the 720x1280 references. Font names are visual matches, not confirmed.
 Where a reference differs from `CLAUDE.md`, `CLAUDE.md` wins.
 
@@ -45,9 +45,17 @@ Where a reference differs from `CLAUDE.md`, `CLAUDE.md` wins.
 
 Both: 1 to 4 words per group, words added one by one with the voice, each fading and rising slightly in about 0.1 s, group replaced with no exit animation.
 
-**Ours:** groups of 3 to 4 words, all visible, with exactly ONE highlighted word moving with the speech. The references instead keep keywords coloured; do not do that, as it would make two highlights. Bold sans, 60 to 72 px. Keep the text on a plain area or in a bar so it never sits on a busy background.
+**Ours:** groups of 3 to 4 words in font style C (below), with exactly ONE highlight at most. Bold sans, 60 to 72 px. Keep the text on a plain area or in a bar so it never sits on a busy background.
 
-## Type
+## Font style C (chosen by the user; use this for captions and headlines)
+Font names are close free matches, not confirmed.
+- **Captions:** white, medium-weight, tightly spaced sans (Host Grotesk 600, about 64 px) with a faint white glow, on a dark area.
+- **Key word:** at most one per group, in glowing blue italic serif (EB Garamond 600 italic, about 88 px, #3E82FF). It replaces the moving highlight: words appear one by one with the voice, so the caption still follows the speech.
+- **Motion:** each word fades in and rises about 30 px in 0.2 s; the group then disappears with no exit animation.
+- **Headlines:** geometric extra-bold capitals (League Spartan 800), one part in blue (#1F5BFF on light, #3E82FF on dark).
+- C places captions over two lines on a soft dark haze. Ours sit on one line in a solid black bar when old burned-in captions must be hidden.
+
+## Type (A and B)
 - Headlines and captions: bold, tight neo-grotesque sans (Inter-like, 700 to 900).
 - Accent words: condensed italic serif, one per headline at most.
 - Step labels: wide extra-bold capitals in a white pill with a thin outline (B).
