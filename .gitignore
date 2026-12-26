@@ -1,0 +1,18 @@
+# This repository is public: keep media and secrets out of it
+raw-footage/*
+reference/*
+export/*
+!*/.gitkeep
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+cookies*.txt
+
+# Installed packages and caches
+node_modules/
+__pycache__/
+.venv/
+.hyperframes/
