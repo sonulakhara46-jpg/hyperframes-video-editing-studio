@@ -1,8 +1,16 @@
 # Style sheet
 
-Built from 3 references: A and B for the whole style, C for the font style (see "Font style C"). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
+Built from 4 references: A and B for the whole style, C for the font style (see "Font style C"), D for the dark blue graphics (see "Reference D"). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
 All sizes are for 1080x1920, scaled up from the 720x1280 references. Font names are visual matches, not confirmed.
 Where a reference differs from `CLAUDE.md`, `CLAUDE.md` wins.
+
+## User preferences (learned from feedback; these win over every reference)
+- **Speaker:** full screen, original room kept. Nothing may cover the hair or face. Large split screens and big white cards were disliked.
+- **Overlays:** small, in the empty area above the hair, with crisp thin borders. Lists go in a small card. No ring behind the head.
+- **Text:** font style C. No black shadow or haze behind it; use a thin navy outline (#0A1536) so it stays readable.
+- **Name box:** small black strip with a thin blue gradient border and a small blue job tag below it.
+- **Sound:** no background music unless asked. Plenty of effects matched to the words. Voice loud (about -13 to -14 LUFS), noise removed, long pauses trimmed.
+- **Delivery:** Instagram Reel format, no extra compression.
 
 ## The shared formula
 1. A talking head carries the video; clean graphics show each thing as it is said.
@@ -89,3 +97,28 @@ Font names are close free matches, not confirmed.
 ## Differences we keep on purpose
 - Important text stays between y 200 and y 1620.
 - No invented numbers or claims, even though the references lead with numbers.
+
+## Reference D (dark blue explainer)
+Length 69 s: 64 s of content, then 4.7 s of legal and logo cards. Loudness -14.0 LUFS. Speech about 210 words per minute, approximate because Whisper made mistakes.
+
+**What makes it work**
+- **One colour world:** near-black background with a soft blue glow (#002D55 in the centre, fading to black), white text, and one light blue accent (#64B5FB). Speaker's room is dark too, so graphics and footage blend with a soft fade instead of a hard divider.
+- **Two-level captions:** a small white line builds word by word (about 42 px), then the key phrase lands below it in large light blue extra-bold with a glow (about 105 px, mostly capitals). One big phrase per sentence.
+- **Every noun gets a picture:** thin white line icons with blue fill appear on the word.
+- **Ideas shown as simple meters:** a budget bar fills until it overflows; one large block splits into equal small tiles; a selector highlights its first and last values.
+- **Big numbers:** condensed, about 230 px tall, white, with the unit in blue.
+- **Dark glass cards:** translucent navy, thin light border, rounded. Checklist rows add one at a time with a blue tick.
+
+**Hook (first 3 s):** starts on the first word with a relatable need, not a product. First icon by about 0.2 s, big blue phrase at about 1.8 s, second icon at about 2 s, then the problem from about 2.8 s. The product is named only at about 20 s.
+
+**Rhythm:** a layout change every 2 to 8 s (about 4 s on average), with something new inside each layout about every second. All layout changes are hard cuts; elements fade and rise in about 0.2 s.
+
+**Layouts, in rotation:** speaker in the lower half with graphics above; closer speaker with captions on the chest over a dark fade; full graphic with voice only.
+
+**Structure:** need, problem, smart way, solution, features with numbers, best part as a checklist, proof of reach, back to the opening example, one reminder, comment keyword.
+
+**Sound:** short bright chimes seem to sit on ticks and reveals (about 25, 32, 35, 45 and 46 s). Judged from the spectrum, not by ear.
+
+**Weak points to avoid:** the full-graphic scenes open almost empty for about half a second; some icons and captions sit too close to the top edge.
+
+**Use in our videos:** two-level captions, line icons, meters, dark glass cards, big numbers and the need-first hook, placed above the hair with the speaker full screen. Numbers only when the user says them. Full-graphic scenes only if the user approves them in the storyboard. Skip the dark fade behind captions.
