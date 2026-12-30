@@ -1,11 +1,11 @@
 # Style sheet
 
-Built from 4 references: A and B for the whole style, C for the font style (see "Font style C"), D for the dark blue graphics (see "Reference D"). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
+Built from 5 references: A and B for the whole style, C for the font style (see "Font style C"), D for the dark blue graphics (see "Reference D"), E for emotional milestone reels (see "Reference E"). It describes structure and feel only: never reuse their footage, script, voice, music, logos or characters.
 All sizes are for 1080x1920, scaled up from the 720x1280 references. Font names are visual matches, not confirmed.
 Where a reference differs from `CLAUDE.md`, `CLAUDE.md` wins.
 
 ## User preferences (learned from feedback; these win over every reference)
-- **Speaker:** full screen, original room kept. Nothing may cover the hair or face. Large split screens and big white cards were disliked.
+- **Speaker:** full screen, original room kept unless the user picks another background. A dark blue glow background (style D) has been approved for one reel; ask each time. Nothing may cover the hair or face. Large split screens and big white cards were disliked.
 - **Overlays:** small, in the empty area above the hair, with crisp thin borders. Lists go in a small card. No ring behind the head.
 - **Text:** font style C. No black shadow or haze behind it; use a thin navy outline (#0A1536) so it stays readable.
 - **Name box:** small black strip with a thin blue gradient border and a small blue job tag below it.
@@ -122,3 +122,22 @@ Length 69 s: 64 s of content, then 4.7 s of legal and logo cards. Loudness -14.0
 **Weak points to avoid:** the full-graphic scenes open almost empty for about half a second; some icons and captions sit too close to the top edge.
 
 **Use in our videos:** two-level captions, line icons, meters, dark glass cards, big numbers and the need-first hook, placed above the hair with the speaker full screen. Numbers only when the user says them. Full-graphic scenes only if the user approves them in the storyboard. Skip the dark fade behind captions.
+
+## Reference E (emotional milestone reel)
+A different kind of video: real event footage with story text and film-style audio, and nobody talking to camera. Use it for achievements, results days, convocations, festivals and personal stories. Do not use it for teaching reels.
+Length 23 s. Loudness -14.1 LUFS, peak -0.6 dBFS.
+
+**What makes it work**
+- **One fixed line for the whole video:** a small black rounded banner (about 850 px wide, y about 345 to 415) that contrasts a long effort with a short moment. Anyone who joins late still understands the story.
+- **Double exposure:** from about 1.7 to 11.6 s two clips play on top of each other, the big moment behind and the personal one (friends, family) in front. The clean single shot returns when the message turns hopeful, so the change itself feels like a release.
+- **Handwritten subtitles:** thin white script, about 60 to 95 px, near the middle of the screen, one short phrase for 1 to 2 s.
+- **Three-font payoff:** key word in heavy red capitals (about 67 px tall), next word in wide white lowercase, last words in script, stacked with a slight overlap, each arriving with the audio.
+- **Silence of text:** after the payoff at about 15 s there are no more subtitles. The footage and music carry the last 7 s, then a short fade to black.
+
+**Hook (first 3 s):** the banner is there from the first frame, and the person's name builds word by word in heavy white capitals within about 0.5 s.
+
+**Sound:** quiet live event sound, a hard stop at about 1.9 s, then dialogue over a low bed, a build-up and a change to full music at about 14.4 s. Judged from the spectrum, not by ear.
+
+**Weak points to avoid:** thin script is hard to read on bright or busy areas; the longest subtitle nearly touches the right edge; double exposure hides faces if held too long; people crossing the camera distract.
+
+**Use in our videos:** the fixed contrast banner, double exposure, script subtitles with a thin navy outline, the three-font payoff in blue instead of red, and the quiet ending. Needs at least two of the user's own clips. This style depends on music, so ask first. Never use film dialogue or commercial songs: use the user's own voice, their event sound, or audio they add in Instagram.
