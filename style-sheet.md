@@ -141,3 +141,14 @@ Length 23 s. Loudness -14.1 LUFS, peak -0.6 dBFS.
 **Weak points to avoid:** thin script is hard to read on bright or busy areas; the longest subtitle nearly touches the right edge; double exposure hides faces if held too long; people crossing the camera distract.
 
 **Use in our videos:** the fixed contrast banner, double exposure, script subtitles with a thin navy outline, the three-font payoff in blue instead of red, and the quiet ending. Needs at least two of the user's own clips. This style depends on music, so ask first. Never use film dialogue or commercial songs: use the user's own voice, their event sound, or audio they add in Instagram.
+
+## Reference F (typed dialogue over an event clip)
+
+Landscape stage clip, one emotional spoken audio, and the spoken line typed on screen in sync. No banner, no box, no other graphics.
+
+- **Main text:** rounded art-deco sans (closest free font: Righteous), white, one short line at a time, centred just above the people.
+- **One accent line:** hand-drawn capitals (Boogaloo) in yellow `#FCD100`.
+- **Payoff in three steps:** a very large yellow word at the left (Righteous), then a white line lower and further right, then a white script line (Molle italic) lower still. The three form a staircase and stay together.
+- **Motion:** letters type on, about 15 letters a second, starting with the spoken line; hold; fade out in about 0.2 s. The payoff words appear at once, each on its spoken word.
+- **Ending:** no text for the last 1 to 1.5 s.
+- **Our changes:** thin navy outline so white text stays readable on bright screens; correct spelling; text never on faces.
