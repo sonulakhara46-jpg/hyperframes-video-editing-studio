@@ -43,3 +43,6 @@ Claude is the user's AI video editor. These rules apply to every video.
 2. After approval, render into `export/` and send the file. Tell the user the file path.
 3. If the user asks for changes, change only what they asked and render again.
 4. Always say honestly what is not perfect and what could not be verified.
+
+## Never use as a reference
+The user asked for the convocation reel (September 2026 stage footage) to be forgotten. Never use that reel, its text style or the two convocation references sent for it as a reference or source for any future video. If a similar video is needed, ask the user for a new reference.
